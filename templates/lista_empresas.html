@@ -15,51 +15,24 @@
     </div>
 
     <nav class="menu">
-        <a href="/dashboard">▦ <span>Dashboard</span></a>
-        <a class="active" href="/empresas">▤ <span>Empresas</span></a>
-        <a href="/projetos">▣ <span>Projetos</span></a>
+        <a href="/dashboard">
+            <img src="{{ url_for('static', filename='pngs/dashboard.png') }}" alt="Dashboard" style="width:18px; height:18px; vertical-align:text-bottom; filter: grayscale(100%) opacity(0.6);"> <span>Dashboard</span>
+        </a>
+        <a class="active" href="/empresas">
+            <img src="{{ url_for('static', filename='pngs/business-and-trade.png') }}" alt="Empresas" style="width:18px; height:18px; vertical-align:text-bottom; filter: brightness(0) invert(1);"> <span>Empresas</span>
+        </a>
+        <a href="/projetos">
+            <img src="{{ url_for('static', filename='pngs/folder.png') }}" alt="Projetos" style="width:18px; height:18px; vertical-align:text-bottom; filter: grayscale(100%) opacity(0.6);"> <span>Projetos</span>
+        </a>
     </nav>
 
     <div class="sidebar-bottom">
-        <div class="company-dropdown-area">
 
-    <div class="company-menu" id="companyMenu">
-
-        <a href="#">
-            Empresa Demo
-        </a>
-
-        <a href="#">
-            Outra Empresa
-        </a>
-
-        <div class="company-divider"></div>
-
-        <a href="/empresas" class="create-company-link">
-            + Criar nova empresa
-        </a>
-
-    </div>
-
-    <button
-        class="company-select company-toggle"
-        onclick="toggleCompanyMenu()"
-    >
-
-        <span>
-            ▤ <strong>Empresa Demo</strong>
-        </span>
-
-        <span>⌄</span>
-
-    </button>
-
-</div>
 
         <div class="user-dropdown-area">
             <div class="user-menu" id="userMenu">
                 <a href="/perfil">♙ Meu Perfil</a>
-                <a href="/configuracoes">⚙ Configurações</a>
+
 
                 <div class="menu-divider"></div>
 
@@ -116,8 +89,8 @@
                 </div>
 
                 <div class="company-card-footer">
-                    <span>♙ 12 membros</span>
-                    <span>▣ 8 projetos</span>
+                    <span><img src="{{ url_for('static', filename='pngs/users.png') }}" alt="users" style="width:14px; height:14px; vertical-align:text-bottom; filter: grayscale(100%) opacity(0.6);"> 12 membros</span>
+                    <span><img src="{{ url_for('static', filename='pngs/folder.png') }}" alt="folder" style="width:14px; height:14px; vertical-align:text-bottom; filter: grayscale(100%) opacity(0.6);"> 8 projetos</span>
                 </div>
             </article>
 
@@ -134,8 +107,8 @@
                 </div>
 
                 <div class="company-card-footer">
-                    <span>♙ 5 membros</span>
-                    <span>▣ 3 projetos</span>
+                    <span><img src="{{ url_for('static', filename='pngs/users.png') }}" alt="users" style="width:14px; height:14px; vertical-align:text-bottom; filter: grayscale(100%) opacity(0.6);"> 5 membros</span>
+                    <span><img src="{{ url_for('static', filename='pngs/folder.png') }}" alt="folder" style="width:14px; height:14px; vertical-align:text-bottom; filter: grayscale(100%) opacity(0.6);"> 3 projetos</span>
                 </div>
             </article>
 
@@ -152,8 +125,8 @@
                 </div>
 
                 <div class="company-card-footer">
-                    <span>♙ 25 membros</span>
-                    <span>▣ 15 projetos</span>
+                    <span><img src="{{ url_for('static', filename='pngs/users.png') }}" alt="users" style="width:14px; height:14px; vertical-align:text-bottom; filter: grayscale(100%) opacity(0.6);"> 25 membros</span>
+                    <span><img src="{{ url_for('static', filename='pngs/folder.png') }}" alt="folder" style="width:14px; height:14px; vertical-align:text-bottom; filter: grayscale(100%) opacity(0.6);"> 15 projetos</span>
                 </div>
             </article>
 

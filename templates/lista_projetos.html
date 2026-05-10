@@ -20,55 +20,22 @@
     <nav class="menu">
 
         <a href="/dashboard">
-            ▦ <span>Dashboard</span>
+            <img src="{{ url_for('static', filename='pngs/dashboard.png') }}" alt="Dashboard" style="width:18px; height:18px; vertical-align:text-bottom; filter: grayscale(100%) opacity(0.6);"> <span>Dashboard</span>
         </a>
 
         <a href="/empresas">
-            ▤ <span>Empresas</span>
+            <img src="{{ url_for('static', filename='pngs/business-and-trade.png') }}" alt="Empresas" style="width:18px; height:18px; vertical-align:text-bottom; filter: grayscale(100%) opacity(0.6);"> <span>Empresas</span>
         </a>
 
         <a class="active" href="/projetos">
-            ▣ <span>Projetos</span>
+            <img src="{{ url_for('static', filename='pngs/folder.png') }}" alt="Projetos" style="width:18px; height:18px; vertical-align:text-bottom; filter: brightness(0) invert(1);"> <span>Projetos</span>
         </a>
 
     </nav>
 
     <div class="sidebar-bottom">
 
-        <div class="company-dropdown-area">
 
-    <div class="company-menu" id="companyMenu">
-
-        <a href="#">
-            Empresa Demo
-        </a>
-
-        <a href="#">
-            Outra Empresa
-        </a>
-
-        <div class="company-divider"></div>
-
-        <a href="/empresas" class="create-company-link">
-            + Criar nova empresa
-        </a>
-
-    </div>
-
-    <button
-        class="company-select company-toggle"
-        onclick="toggleCompanyMenu()"
-    >
-
-        <span>
-            ▤ <strong>Empresa Demo</strong>
-        </span>
-
-        <span>⌄</span>
-
-    </button>
-
-</div>
 
         <div class="user-dropdown-area">
 
@@ -78,9 +45,6 @@
                     ♙ Meu Perfil
                 </a>
 
-                <a href="/configuracoes">
-                    ⚙ Configurações
-                </a>
 
                 <div class="menu-divider"></div>
 
@@ -230,9 +194,9 @@
 
                 <div class="project-footer">
 
-                    <span>♙ 5</span>
+                    <span><img src="{{ url_for('static', filename='pngs/users.png') }}" alt="users" style="width:14px; height:14px; vertical-align:text-bottom; filter: grayscale(100%) opacity(0.6);"> 5</span>
 
-                    <span>▤ 12</span>
+                    <span><img src="{{ url_for('static', filename='pngs/file.png') }}" alt="file" style="width:14px; height:14px; vertical-align:text-bottom; filter: grayscale(100%) opacity(0.6);"> 12</span>
 
                     <span>◫ 24/04/2026</span>
 
@@ -293,9 +257,9 @@
 
                 <div class="project-footer">
 
-                    <span>♙ 3</span>
+                    <span><img src="{{ url_for('static', filename='pngs/users.png') }}" alt="users" style="width:14px; height:14px; vertical-align:text-bottom; filter: grayscale(100%) opacity(0.6);"> 3</span>
 
-                    <span>▤ 8</span>
+                    <span><img src="{{ url_for('static', filename='pngs/file.png') }}" alt="file" style="width:14px; height:14px; vertical-align:text-bottom; filter: grayscale(100%) opacity(0.6);"> 8</span>
 
                     <span>◫ 23/04/2026</span>
 
@@ -360,9 +324,9 @@
 
                 <div class="project-footer">
 
-                    <span>♙ 4</span>
+                    <span><img src="{{ url_for('static', filename='pngs/users.png') }}" alt="users" style="width:14px; height:14px; vertical-align:text-bottom; filter: grayscale(100%) opacity(0.6);"> 4</span>
 
-                    <span>▤ 15</span>
+                    <span><img src="{{ url_for('static', filename='pngs/file.png') }}" alt="file" style="width:14px; height:14px; vertical-align:text-bottom; filter: grayscale(100%) opacity(0.6);"> 15</span>
 
                     <span>◫ 22/04/2026</span>
 
@@ -423,9 +387,9 @@
 
                 <div class="project-footer">
 
-                    <span>♙ 2</span>
+                    <span><img src="{{ url_for('static', filename='pngs/users.png') }}" alt="users" style="width:14px; height:14px; vertical-align:text-bottom; filter: grayscale(100%) opacity(0.6);"> 2</span>
 
-                    <span>▤ 6</span>
+                    <span><img src="{{ url_for('static', filename='pngs/file.png') }}" alt="file" style="width:14px; height:14px; vertical-align:text-bottom; filter: grayscale(100%) opacity(0.6);"> 6</span>
 
                     <span>◫ 19/04/2026</span>
 

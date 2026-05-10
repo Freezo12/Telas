@@ -22,15 +22,15 @@
     <!-- MENU -->
     <nav class="menu">
         <a class="active" href="/dashboard">
-            ▦ <span>Dashboard</span>
+            <img src="{{ url_for('static', filename='pngs/dashboard.png') }}" alt="Dashboard" style="width:18px; height:18px;"> <span>Dashboard</span>
         </a>
 
         <a href="/empresas">
-            ▤ <span>Empresas</span>
+            <img src="{{ url_for('static', filename='pngs/business-and-trade.png') }}" alt="Empresas" style="width:18px; height:18px;"> <span>Empresas</span>
         </a>
 
         <a href="/projetos">
-            ▣ <span>Projetos</span>
+            <img src="{{ url_for('static', filename='pngs/folder.png') }}" alt="Projetos" style="width:18px; height:18px;"> <span>Projetos</span>
         </a>
     </nav>
 
@@ -38,40 +38,7 @@
     <div class="sidebar-bottom">
 
         <!-- EMPRESA -->
-        <div class="company-dropdown-area">
 
-    <div class="company-menu" id="companyMenu">
-
-        <a href="#">
-            Empresa Demo
-        </a>
-
-        <a href="#">
-            Outra Empresa
-        </a>
-
-        <div class="company-divider"></div>
-
-        <a href="/empresas" class="create-company-link">
-            + Criar nova empresa
-        </a>
-
-    </div>
-
-    <button
-        class="company-select company-toggle"
-        onclick="toggleCompanyMenu()"
-    >
-
-        <span>
-            ▤ <strong>Empresa Demo</strong>
-        </span>
-
-        <span>⌄</span>
-
-    </button>
-
-</div>
 
         <!-- MENU DROPDOWN DO USUÁRIO -->
         <div class="user-dropdown-area">
@@ -83,9 +50,6 @@
                     ♙ Meu Perfil
                 </a>
 
-                <a href="/configuracoes">
-                    ⚙ Configurações
-                </a>
 
                 <div class="menu-divider"></div>
 
@@ -126,8 +90,8 @@
         <header class="dash-header">
             <h1>Olá, Usuário! 👋</h1>
 
-            <p>
-                ▤ Empresa atual:
+            <p style="display:flex; align-items:center; gap:6px;">
+                <img src="{{ url_for('static', filename='pngs/business-and-trade.png') }}" alt="Empresa" style="width:16px; height:16px;"> Empresa atual:
                 <strong>Empresa Demo</strong>
             </p>
         </header>
@@ -139,7 +103,7 @@
 
                 <div class="stat-top">
                     <div class="stat-icon blue">
-                        ▣
+                        <img src="{{ url_for('static', filename='pngs/folder.png') }}" alt="Projetos" style="width:24px; height:24px; filter: brightness(0) invert(1);">
                     </div>
 
                     <span>↗</span>
@@ -154,7 +118,7 @@
 
                 <div class="stat-top">
                     <div class="stat-icon green">
-                        ▤
+                        <img src="{{ url_for('static', filename='pngs/file.png') }}" alt="Documentos" style="width:24px; height:24px; filter: brightness(0) invert(1);">
                     </div>
 
                     <span>↗</span>
@@ -169,7 +133,7 @@
 
                 <div class="stat-top">
                     <div class="stat-icon purple">
-                        ▱
+                        <img src="{{ url_for('static', filename='pngs/presentation.png') }}" alt="Apresentações" style="width:24px; height:24px; filter: brightness(0) invert(1);">
                     </div>
 
                     <span>↗</span>
@@ -184,7 +148,7 @@
 
                 <div class="stat-top">
                     <div class="stat-icon orange">
-                        ▧
+                        <img src="{{ url_for('static', filename='pngs/diagram.png') }}" alt="Diagramas" style="width:24px; height:24px; filter: brightness(0) invert(1);">
                     </div>
 
                     <span>↗</span>
@@ -204,18 +168,18 @@
             <div class="panel">
 
                 <div class="panel-title">
-                    <h2>◷ Projetos Recentes</h2>
+                    <h2><img src="{{ url_for('static', filename='pngs/clock.png') }}" alt="Recentes" style="width:20px; height:20px; vertical-align:text-bottom;"> Projetos Recentes</h2>
 
-                    <a href="#">
+                    <a href="/projetos">
                         Ver todos ›
                     </a>
                 </div>
 
                 <!-- ITEM -->
-                <div class="list-item">
+                <a href="/projeto" class="list-item" style="text-decoration: none; color: inherit;">
 
                     <div class="item-icon purple">
-                        ▣
+                        <img src="{{ url_for('static', filename='pngs/folder.png') }}" alt="Projeto" style="width:20px; height:20px; filter: brightness(0) invert(1);">
                     </div>
 
                     <div class="item-text">
@@ -224,18 +188,18 @@
                     </div>
 
                     <div class="item-meta">
-                        ▤ 12 &nbsp;&nbsp;
-                        ♙ 5 &nbsp;&nbsp;
+                        <img src="{{ url_for('static', filename='pngs/file.png') }}" alt="file" style="width:14px; height:14px; vertical-align:text-bottom; filter: grayscale(100%) opacity(0.6);"> 12 &nbsp;&nbsp;
+                        <img src="{{ url_for('static', filename='pngs/users.png') }}" alt="users" style="width:14px; height:14px; vertical-align:text-bottom; filter: grayscale(100%) opacity(0.6);"> 5 &nbsp;&nbsp;
                         ›
                     </div>
 
-                </div>
+                </a>
 
                 <!-- ITEM -->
-                <div class="list-item">
+                <a href="/projeto" class="list-item" style="text-decoration: none; color: inherit;">
 
                     <div class="item-icon purple">
-                        ▣
+                        <img src="{{ url_for('static', filename='pngs/folder.png') }}" alt="Projeto" style="width:20px; height:20px; filter: brightness(0) invert(1);">
                     </div>
 
                     <div class="item-text">
@@ -244,18 +208,18 @@
                     </div>
 
                     <div class="item-meta">
-                        ▤ 8 &nbsp;&nbsp;
-                        ♙ 3 &nbsp;&nbsp;
+                        <img src="{{ url_for('static', filename='pngs/file.png') }}" alt="file" style="width:14px; height:14px; vertical-align:text-bottom; filter: grayscale(100%) opacity(0.6);"> 8 &nbsp;&nbsp;
+                        <img src="{{ url_for('static', filename='pngs/users.png') }}" alt="users" style="width:14px; height:14px; vertical-align:text-bottom; filter: grayscale(100%) opacity(0.6);"> 3 &nbsp;&nbsp;
                         ›
                     </div>
 
-                </div>
+                </a>
 
                 <!-- ITEM -->
-                <div class="list-item">
+                <a href="/projeto" class="list-item" style="text-decoration: none; color: inherit;">
 
                     <div class="item-icon purple">
-                        ▣
+                        <img src="{{ url_for('static', filename='pngs/folder.png') }}" alt="Projeto" style="width:20px; height:20px; filter: brightness(0) invert(1);">
                     </div>
 
                     <div class="item-text">
@@ -264,12 +228,12 @@
                     </div>
 
                     <div class="item-meta">
-                        ▤ 15 &nbsp;&nbsp;
-                        ♙ 4 &nbsp;&nbsp;
+                        <img src="{{ url_for('static', filename='pngs/file.png') }}" alt="file" style="width:14px; height:14px; vertical-align:text-bottom; filter: grayscale(100%) opacity(0.6);"> 15 &nbsp;&nbsp;
+                        <img src="{{ url_for('static', filename='pngs/users.png') }}" alt="users" style="width:14px; height:14px; vertical-align:text-bottom; filter: grayscale(100%) opacity(0.6);"> 4 &nbsp;&nbsp;
                         ›
                     </div>
 
-                </div>
+                </a>
 
             </div>
 
@@ -278,19 +242,19 @@
 
                 <div class="panel-title">
 
-                    <h2>▤ Minhas Empresas</h2>
+                    <h2><img src="{{ url_for('static', filename='pngs/business-and-trade.png') }}" alt="Empresas" style="width:20px; height:20px; vertical-align:text-bottom;"> Minhas Empresas</h2>
 
-                    <a href="#">
+                    <a href="/empresas">
                         Ver todas ›
                     </a>
 
                 </div>
 
                 <!-- ITEM -->
-                <div class="list-item company-item">
+                <a href="/empresa" class="list-item company-item" style="text-decoration: none; color: inherit;">
 
                     <div class="item-icon green">
-                        ▤
+                        <img src="{{ url_for('static', filename='pngs/business-and-trade.png') }}" alt="Empresa" style="width:20px; height:20px; filter: brightness(0) invert(1);">
                     </div>
 
                     <div class="item-text">
@@ -304,13 +268,13 @@
                         ›
                     </div>
 
-                </div>
+                </a>
 
                 <!-- ITEM -->
-                <div class="list-item company-item">
+                <a href="/empresa" class="list-item company-item" style="text-decoration: none; color: inherit;">
 
                     <div class="item-icon green">
-                        ▤
+                        <img src="{{ url_for('static', filename='pngs/business-and-trade.png') }}" alt="Empresa" style="width:20px; height:20px; filter: brightness(0) invert(1);">
                     </div>
 
                     <div class="item-text">
@@ -324,7 +288,7 @@
                         ›
                     </div>
 
-                </div>
+                </a>
 
             </div>
 
